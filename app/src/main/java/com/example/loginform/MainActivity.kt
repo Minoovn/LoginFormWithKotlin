@@ -70,7 +70,7 @@ fun LoginForm(modifier: Modifier = Modifier) {
             .fillMaxSize()
             .background(lightBackground)
             .padding(24.dp),
-        verticalArrangement = Arrangement.Top   // 👈 مهم
+        verticalArrangement = Arrangement.Top   
     ) {
 
 

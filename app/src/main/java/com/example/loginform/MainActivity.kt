@@ -69,8 +69,8 @@ fun LoginForm(modifier: Modifier = Modifier) {
         modifier = modifier
             .fillMaxSize()
             .background(lightBackground)
-            .padding(24.dp),
-        verticalArrangement = Arrangement.Top   
+            .padding(8.dp),
+        verticalArrangement = Arrangement.Top
     ) {
 
 
@@ -80,7 +80,7 @@ fun LoginForm(modifier: Modifier = Modifier) {
             color = Color(0xFF4E5B95),
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 32.dp),
+                .padding(bottom = 16.dp),
             textAlign = TextAlign.Center
         )
 
@@ -115,7 +115,7 @@ fun LoginForm(modifier: Modifier = Modifier) {
             ),
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 24.dp)
+                .padding(bottom = 16.dp)
         )
 
 
